@@ -26,6 +26,11 @@ Use it to **learn** (follow the numbered order), to **reference** (each concept'
 interview questions are answered where it's implemented), or to **teach** (each
 folder is a self-contained lesson with a live demo).
 
+*Workflow note: built in an AI pair-programming setup (Claude Code) — every
+prototype is then run, tested, tweaked, and studied hands-on, per the working
+method in [PLAN.md](PLAN.md). The debugging stories in [LESSONS.md](LESSONS.md)
+are from real sessions.*
+
 > 📋 **[PLAN.md](PLAN.md) is the master document** — full plan, environment setup, and
 > step-by-step execution guide for every prototype. Start there.
 > 🔧 **[LESSONS.md](LESSONS.md)** — every real bug hit while building this lab, with
