@@ -1,0 +1,39 @@
+# =============================================================================
+# Modelfile — build a CUSTOM Ollama model (prototype-04 extension)
+# =============================================================================
+# A Modelfile is to Ollama what a Dockerfile is to Docker: a recipe that takes
+# a base model and bakes in your own defaults (system prompt, sampling
+# parameters), producing a NEW named model.
+#
+# BUILD IT (one time):
+#   ollama create bank-assist -f Modelfile
+#
+# USE IT:
+#   ollama run bank-assist "What is FOIR?"
+#   ...or set LLM_MODEL = "bank-assist" in config.py and query the pipeline —
+#   note you can then REMOVE the system prompt from the API call, because
+#   it's baked into the model itself.
+#
+# WHY THIS MATTERS:
+#   In production you want behavior (persona, tone, guardrails, temperature)
+#   version-controlled next to the code — not scattered across app configs.
+# =============================================================================
+
+# The base model to start from (must already be pulled: ollama pull llama3.2)
+FROM llama3.2
+
+# Sampling parameters baked into the model.
+# temperature 0.2 → low randomness; right for factual banking Q&A.
+PARAMETER temperature 0.2
+
+# num_ctx = context window in tokens. llama3.2 supports up to 128k, but a
+# bigger window = more VRAM. 4096 is plenty for naive RAG's 3 chunks.
+PARAMETER num_ctx 4096
+
+# The system prompt baked into the model — every conversation starts with this.
+SYSTEM """You are Bank-Assist, a precise assistant for bank staff.
+Answer questions about loan products, deposits, and bank policy.
+Answer ONLY from context provided by the user. If the answer is not in the
+provided context, say "I don't have that information in the provided documents."
+Never invent interest rates, eligibility rules, or policy details.
+Keep answers short and factual."""
