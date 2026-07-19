@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Data & models (downloaded at runtime, never committed)
+*.faiss
+chroma_db/
+mlruns/
+models/
+*.gguf
+*.safetensors
+04-naive-rag/storage/
+04-naive-rag/.env
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Secrets
+.env
