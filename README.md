@@ -1,12 +1,30 @@
 # AI Engineering Lab
 
-Hands-on prototypes for modern AI engineering — RAG, agents, LLM serving, evaluation,
-safety, and MLOps. Each numbered folder is **one concept**: a small runnable script plus
-a README that explains what the concept is, why it exists, and the questions people
-actually ask about it.
+**One concept per folder. Runnable in minutes. Explained like a teacher, measured
+like an engineer.**
 
-Built by a banking-tech engineer moving deeper into AI/ML — prototypes use
-banking-flavored examples (loan products, RBI circulars, credit risk, financial news).
+A hands-on lab of standalone prototypes covering the modern AI engineering stack —
+embeddings, vector search, RAG, hybrid retrieval, reranking, LangChain/LangGraph
+agents, evaluation, model serving, fine-tuning, MLOps, and AI safety. Built by a
+banking-technology engineer, so every example is banking-flavored: loan products,
+policy circulars, credit risk, financial news.
+
+**What makes this different from tutorial repos:**
+
+- 🧩 **Standalone & parameterized** — copy any folder out and it still runs; every
+  tunable lives in a commented `CONFIG` block, so learning = change a knob, re-run,
+  observe.
+- 📏 **Measured, not claimed** — READMEs contain real numbers from real runs on
+  modest hardware (speed/recall tables, score separations, latency economics).
+- 🔍 **Honest about failures** — where naive RAG blends facts or a fusion algorithm
+  demotes the right answer, that's documented and explained, because the failure
+  modes *are* the curriculum.
+- 🐛 **[LESSONS.md](LESSONS.md)** — every real bug hit while building this, written
+  as symptom → investigation → root cause → fix → general principle.
+
+Use it to **learn** (follow the numbered order), to **reference** (each concept's
+interview questions are answered where it's implemented), or to **teach** (each
+folder is a self-contained lesson with a live demo).
 
 > 📋 **[PLAN.md](PLAN.md) is the master document** — full plan, environment setup, and
 > step-by-step execution guide for every prototype. Start there.
