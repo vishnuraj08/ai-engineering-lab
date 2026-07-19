@@ -10,6 +10,8 @@ banking-flavored examples (loan products, RBI circulars, credit risk, financial 
 
 > 📋 **[PLAN.md](PLAN.md) is the master document** — full plan, environment setup, and
 > step-by-step execution guide for every prototype. Start there.
+> 🔧 **[LESSONS.md](LESSONS.md)** — every real bug hit while building this lab, with
+> the full debugging thought process and the general principle extracted from each.
 
 ## Learning map
 
